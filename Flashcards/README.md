@@ -1,6 +1,6 @@
 # IGCSE 0547 Chinese Flashcards 
 
-## Run it
+## Run it 
 1. Unzip this folder.
 2. Open the folder in VS Code.
 3. Open `index.html` in a browser (double-click it), or use the VS Code Live Server extension.
