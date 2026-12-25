@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0547 Chinese Flashcards</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">汉字 <span>0547 VOCAB TRAINER</span></div><div class="sub">Cambridge IGCSE Mandarin · HSK-style recall</div></header>
+<main>
+<section class="stats">
+  <div><strong id="totalWords">0</strong><span>WORDS</span></div>
+  <div><strong id="correctCount">0</strong><span>CORRECT</span></div>
+  <div><strong id="wrongCount">0</strong><span>WRONG</span></div>
+  <div><strong id="accuracy">—</strong><span>ACCURACY</span></div>
+</section>
+<section class="boxes" aria-label="Filter vocabulary by box">
+  <button type="button" class="box-btn" data-box="1"><span>BOX 1</span><b id="box1">0</b></button>
+  <button type="button" class="box-btn" data-box="2"><span>BOX 2</span><b id="box2">0</b></button>
+  <button type="button" class="box-btn" data-box="3"><span>BOX 3</span><b id="box3">0</b></button>
+  <button type="button" class="box-btn" data-box="4"><span>BOX 4</span><b id="box4">0</b></button>
+  <button type="button" class="box-btn" data-box="5"><span>BOX 5</span><b id="box5">0</b></button>
+</section>
+<section class="study">
+  <div class="study-top">
+    <span>FLASHCARD <b id="reviewCount">0</b> · <b id="studyMode">ALL BOXES</b></span>
+    <div class="timer"><span id="timerText">3.0s</span><div class="track"><i id="timerFill"></i></div></div>
+  </div>
+  <div id="cardArea"></div>
+  <div class="actions"><button id="nextBtn" class="primary" disabled>Next word →</button></div>
+</section>
+<section class="settings">
+  <label><input type="checkbox" id="timerToggle" checked> 3-second timer</label>
+  <label>Timer <select id="timerSeconds"><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option></select> sec</label>
+  <label><input type="checkbox" id="pinyinToggle" checked> Show pinyin</label>
+  <button id="resetBtn" class="text-btn">Reset progress</button>
+</section>
+<section class="library"><button id="showAllBtn" class="text-btn">Show vocabulary list</button><div id="vocabList" hidden></div></section>
+<footer>Progress is saved in this browser on this device. No account required.</footer>
+</main>
+<script src="data/vocab.js"></script><script src="app.js"></script>
+</body></html>
